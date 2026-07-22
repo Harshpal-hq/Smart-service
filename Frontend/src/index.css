@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top right, #e0e7ff 0%, #f8fafc 45%, #f8fafc 100%);
+  color: #0f172a;
+}
