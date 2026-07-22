@@ -4,7 +4,13 @@ const { client } = require("../config/redis");
 
 async function authMiddleware(req, res, next) {
     try {
-        const token = req.cookies.token;
+        const cookieToken = req.cookies.token;
+
+        const bearerToken = req.headers.authorization?.startsWith("Bearer ")
+            ? req.headers.authorization.split(" ")[1]
+            : null;
+
+        const token = cookieToken || bearerToken;
 
         if (!token) {
             return res.status(401).json({ message: "unauthorized" });

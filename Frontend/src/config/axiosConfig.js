@@ -13,6 +13,12 @@ const axiosInstance = axios.create({
 // Request interceptor
 axiosInstance.interceptors.request.use(
   (config) => {
+    const token = localStorage.getItem("token");
+
+    if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+    }
+
     // Token is automatically sent via cookies due to withCredentials
     return config;
   },
