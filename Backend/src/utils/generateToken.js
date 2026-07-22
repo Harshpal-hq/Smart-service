@@ -67,7 +67,7 @@ async function createAuthResponse(user, res, statusCode = 200) {
     res.cookie("token", accessToken, {
         httpOnly: true,
         secure:   process.env.NODE_ENV === "production",
-        sameSite: "lax",
+        sameSite: "none",
         maxAge:   15 * 60 * 1000
     });
 
@@ -75,7 +75,7 @@ async function createAuthResponse(user, res, statusCode = 200) {
     res.cookie("refreshToken", refreshToken, {
         httpOnly: true,
         secure:   process.env.NODE_ENV === "production",
-        sameSite: "lax",
+        sameSite: "none",
         maxAge:   COOKIE_MAX_AGE,
         path:     "/api/auth/refresh-token"
     });
