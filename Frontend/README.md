@@ -1,16 +1,30 @@
-# React + Vite
+# 🎨 Smart Service — Frontend Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This directory contains the React 19 + Vite frontend web application for the **Smart Service** platform.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-smart--service--kappa.vercel.app-22c55e?style=for-the-badge&logo=vercel)](https://smart-service-kappa.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+For full project documentation, architectural overview, backend API specs, and setup instructions, please refer to the main project [README.md](../README.md).
 
-## React Compiler
+## 🚀 Quick Start (Frontend)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+# 1. Install dependencies
+npm install
 
-## Expanding the ESLint configuration
+# 2. Configure environment variables (.env)
+# VITE_API_BASE_URL=http://localhost:3000/api
+# VITE_SOCKET_URL=http://localhost:3000
+# VITE_RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxxxxx
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 3. Start development server
+npm run dev
+```
+
+## 🛠 Tech Stack
+- **React 19** + **Vite 8**
+- **Tailwind CSS v4** + **Framer Motion**
+- **React Router v7**
+- **React Hook Form** + **Zod**
+- **Axios** + **Socket.io Client**
+- **React Hot Toast** & **Lucide React**
