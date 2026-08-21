@@ -33,6 +33,7 @@
   - [Backend (`Backend/.env`)](#backend-backendenv)
   - [Frontend (`Frontend/.env`)](#frontend-frontendenv)
 - [API Endpoints Reference](#-api-endpoints-reference)
+- [Deployment](#-deployment)
 - [Security & Production Readiness](#-security--production-readiness)
 - [License & Acknowledgments](#-license--acknowledgments)
 
@@ -279,6 +280,15 @@ Make sure you have the following installed on your local development machine:
 - `GET /api/admin/kyc/pending` — List pending provider KYC submissions.
 - `PATCH /api/admin/kyc/:id/verify` — Approve or reject provider KYC.
 - `GET /api/admin/users` — Manage platform users and providers.
+
+---
+
+## 🌐 Deployment
+
+The Smart Service frontend is deployed live on Vercel:
+
+- **Live Application URL**: [https://smart-service-kappa.vercel.app/](https://smart-service-kappa.vercel.app/)
+- **Hosting Platform**: Vercel (Vite SPA Routing with `vercel.json` rewrite configuration)
 
 ---
 
